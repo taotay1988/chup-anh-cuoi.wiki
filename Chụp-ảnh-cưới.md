@@ -9,7 +9,7 @@ Vậy nên, tìm được những studio, ảnh viện là một điều dễ nh
 
 CHỤP ẢNH CƯỚI TẠI ZEENFOCUS STUDIO
 
-Không phải nói là quảng cáo, nhưng nhìn vào những bức ảnh được ZeenFocus chụp lại, hẳn các bạn cũng hiểu được giá trị đích thực chúng tôi đem lại. Chúng tôi ở đây bao gồm những Photography chuyên nghiệp nhất, hội tụ với nhau bằng niềm đam mê. Và mục đích cuối cùng của chúng tôi, là truyền niềm đam mê đấy cho người cảm nhận. Chúng tôi yêu thích chụp ảnh, chúng tôi thấy đó là một niềm vui thực sự. Và niềm vui của chúng tôi càng cao hơn nữa nếu những bức ảnh của chúng tôi đem lại niềm vui, niềm hạnh phúc cho mọi người. Nụ cười của các bạn là điều gì đó cực kỳ quý giá mà chúng tôi thật sự chờ mong.
+Không phải nói là quảng cáo, nhưng nhìn vào những bức ảnh được [zeenfocus](http://zeenfocus.com) chụp lại, hẳn các bạn cũng hiểu được giá trị đích thực chúng tôi đem lại. Chúng tôi ở đây bao gồm những Photography chuyên nghiệp nhất, hội tụ với nhau bằng niềm đam mê. Và mục đích cuối cùng của chúng tôi, là truyền niềm đam mê đấy cho người cảm nhận. Chúng tôi yêu thích chụp ảnh, chúng tôi thấy đó là một niềm vui thực sự. Và niềm vui của chúng tôi càng cao hơn nữa nếu những bức ảnh của chúng tôi đem lại niềm vui, niềm hạnh phúc cho mọi người. Nụ cười của các bạn là điều gì đó cực kỳ quý giá mà chúng tôi thật sự chờ mong.
 Chụp Ảnh Cưới
 
 Một ekip chụp ảnh cưới của ZeenFocus tại Đà Nẵng
